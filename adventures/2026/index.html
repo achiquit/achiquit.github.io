@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+    <head>
+        <!-- Google tag (gtag.js) -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=G-7YJWM5NM3W"></script>
+        <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'G-7YJWM5NM3W');
+        </script>
+        <meta charset="UTF-8" name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>2026 Adventures</title>
+        <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+        <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+        <style type="text/tailwindcss">
+        @layer utilities {
+            .hamburger-toggle {
+              @apply [&>div]:h-0 [&>div]:bg-white [&>div]:before:translate-y-0 [&>div]:before:rotate-45 [&>div]:after:translate-y-0 [&>div]:after:-rotate-45;
+            }
+        }
+        </style>
+        <script src="https://kit.fontawesome.com/c8077251a5.js" crossorigin="anonymous"></script>
+        <script src="//cdnjs.cloudflare.com/ajax/libs/seedrandom/3.0.5/seedrandom.min.js"></script>
+        <link href="/styles.css" rel="stylesheet">
+        <link rel="icon" href="/favicon.png">
+    </head>
+    <body class="bg-gray-950">
+
+        <div id="header" class="sticky top-0 z-60"></div>
+        
+        <main id="main" class="bg-gray-950 container mx-auto px-4 py-6 transition-all duration-600">
+
+            <p class="text-white text-center text-6xl pb-6">2026 Adventures</p>
+
+            <!-- Tiles div -->
+            <div class="grow-3 grid grid-cols-1 gap-4 place-content-start md:grid-cols-3">
+
+                <a href="/adventures/2026/longs-keyhole-route#longs">
+                    <div class="bg-[url(/adventures/2026/longs-keyhole-route/tile-3.jpg)] bg-cover w-full aspect-square p-4 flex justify-center color-scroll transition duration-300 transition-discrete">
+                        <h3 class="font-thin text-3xl text-white drop-shadow-lg tile-title content-center text-center">Longs Peak<br>Keyhole Route</h3>
+                    </div>
+                </a>
+
+                <a href="/adventures/2026/longs-keyhole-route#life">
+                    <div class="bg-[url(/adventures/2026/longs-keyhole-route/tile-2.jpg)] bg-cover w-full aspect-square p-4 flex justify-center color-scroll transition duration-300 transition-discrete">
+                        <h3 class="font-thin text-3xl text-white drop-shadow-lg tile-title content-center text-center">Getting Engaged!</h3>
+                    </div>
+                </a>
+
+                <a href="/adventures/2026/cirque-of-the-towers">
+                    <div class="bg-[url(/adventures/2026/cirque-of-the-towers/tile-img.png)] bg-cover w-full aspect-square p-4 flex justify-center color-scroll transition duration-300 transition-discrete">
+                        <h3 class="font-thin text-3xl text-white drop-shadow-lg tile-title content-center text-center">Climbing Cirque of the Towers</h3>
+                    </div>
+                </a>
+
+                <a href="/adventures/2026/spring-trip">
+                    <div class="bg-[url(/adventures/2026/spring-trip/tile-img3.png)] bg-cover w-full aspect-square p-4 flex justify-center color-scroll transition duration-300 transition-discrete grayscale">
+                        <h3 class="font-thin text-3xl text-white drop-shadow-lg tile-title content-center text-center">Spring in Amsterdam & Norway</h3>
+                    </div>
+                </a>
+
+                <a href="/adventures/2026/life-update">
+                    <div class="bg-[url(/adventures/2026/life-update/tile-img.png)] bg-cover w-full aspect-square p-4 flex justify-center color-scroll transition duration-300 transition-discrete grayscale">
+                        <h3 class="font-thin text-3xl text-white drop-shadow-lg tile-title content-center text-center">Life Update: School Edition!</h3>
+                    </div>
+                </a>
+
+                <a href="/adventures/2026/potrero-chico">
+                    <div class="bg-[url(/adventures/2026/potrero-chico/tile-1.jpg)] bg-cover w-full aspect-square p-4 flex justify-center color-scroll transition duration-300 transition-discrete grayscale">
+                        <h3 class="font-thin text-3xl text-white drop-shadow-lg tile-title content-center text-center">Climbing El Potrero Chico</h3>
+                    </div>
+                </a>
+                
+            </div>
+            
+        </main>
+
+        <div id="footer"></div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script type="module" src="/js/script.js"></script>
+    <script type="module" src="/adventures/adventures.js"></script>
+        
+    </body>
+</html>
