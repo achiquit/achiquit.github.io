@@ -35,10 +35,11 @@
     <script src="js/csv_to_html_table.js"></script>
 
     <script>
-        function format_link(link) {
-            if (link)
-                return "<a href='https://www.mountainproject.com/search?q=" + link + "' target='_blank'>" + link + "</a>";
-            else return "";
+        function format_link(climb) {
+            if (climb)
+                return "" + climb + "";
+            else
+                return "";
         }
 
         CsvToHtmlTable.init({
