@@ -34,10 +34,11 @@
     <script src="js/csv_to_html_table.js"></script>
 
     <script>
-        function format_link(link) {
-            if (link)
-                return "<a href='" + link + "' target='_blank'>Beta Link</a>";
-            else return "<p>No beta :(</p>";
+    function format_link(climb) {
+            if (climb)
+                return "" + climb + "";
+            else
+                return "";
         }
 
         CsvToHtmlTable.init({
@@ -54,10 +55,9 @@
                 order: [[0, 'desc']],
                 columnDefs: [
                     {orderable: false, targets: [1, 2, 3]},
-                    // {visible: false, targets: [6]}
                 ]
             },
-            custom_formatting: [[6, format_link]]
+            custom_formatting: [[1, format_link]]
         });
     </script>
 </body>
