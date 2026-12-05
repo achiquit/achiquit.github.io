@@ -9,55 +9,40 @@ dark_emerald = '#007a55'
 bg_black = '#030712'
 emerald_scale = ["#E6FFF7", "#B8FFE8", "#8AFFDA", "#5CFFCB", "#2EFFBD", "#00FFAE", "#00D492", "#00A370", "#007550", "#004731", "#001A11"]
 
-# trad_color = '#9810fa'
 trad_color = "#af58ff"
 sport_color = emerald
 
-website_loc = "../achiquit.github.io/photography/milk"
+geo_df = gpd.read_file("photography/milk/resources/milk-locs.csv")
 
-def heatmap() -> None:
-    geo_df = gpd.read_file("/resources/milk-locs.csv")
-
-    fig = px.density_map(geo_df,
-        lat='Latitude',
-        lon='Longitude',
-        radius=8,
-        center=dict(lat=33, lon=320), zoom=1.4,
-        map_style="carto-darkmatter",
-        hover_data=dict(
-            Latitude=False,
-            Longitude=False,
-            Climb=True,
-            Difficulty=True,
-            Type=True,
-            Height=True,
-            Area=True
-        ),
-        color_continuous_scale=["#ff2b6d", "#9810fa", emerald],
-        range_color=[0,20000]
-    )
-
+fig = px.scatter_map(geo_df,
+    lat='Latitude',
+    lon='Longitude',
+    center=dict(lat=35.96466, lon=-79.00028), zoom=11,
+    map_style="carto-darkmatter",
     hover_data=dict(
-            Latitude=False,
-            Longitude=False,
-            Climb=True,
-            Difficulty=True,
-            Type=True
-        ),
+        Latitude=False,
+        Longitude=False,
+        PhotoID=False,
+        Camera=True,
+        Date=True
+    ),
+    # size=4,
+    color_discrete_sequence=[emerald]
+)
 
-    fig.update_layout(
-        plot_bgcolor=bg_black,
-        paper_bgcolor=bg_black,
-        margin=dict(l=0, r=0, t=0, b=0)
-    )
+fig.update_layout(
+    plot_bgcolor=bg_black,
+    paper_bgcolor=bg_black,
+    margin=dict(l=0, r=0, t=0, b=0)
+)
 
-    config = {
-        'scrollZoom': True,
-        'displaylogo': False,
-        'displayModeBar': True,
-        'modeBarButtonsToRemove': ['select', 'lasso', 'pan', 'toImage']
-    }
+config = {
+    'scrollZoom': True,
+    'displaylogo': False,
+    'displayModeBar': False,
+    'modeBarButtonsToRemove': ['select', 'lasso', 'pan', 'toImage']
+}
 
-    pio.write_html(fig, f'{website_loc}milk-locs.html', include_plotlyjs='cdn')
+# fig.show(config=config)
 
-heatmap()
+pio.write_html(fig, f'photography/milk/resources/milk-locs.html', include_plotlyjs='cdn', config=config)
