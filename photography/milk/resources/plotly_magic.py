@@ -22,7 +22,7 @@ fig = px.scatter_map(geo_df,
     hover_data=dict(
         Latitude=False,
         Longitude=False,
-        PhotoID=False,
+        PhotoID=True,
         Camera=True,
         Date=True
     ),

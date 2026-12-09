@@ -9,3 +9,20 @@ Retrieved 2026-12-05, License - CC BY-SA 3.0
   padding: 50px;
   opacity: 1;
 }
+
+@font-face {
+    font-family: adrip;
+    src: url(/photography/milk/resources/fonts/adrip1.ttf);
+}
+@font-face {
+    font-family: 'babydoll';
+    src: url('/photography/milk/resources/fonts/babydoll.ttf');
+}
+
+.title {
+    font-family: adrip;
+}
+
+.body {
+    font-family: babydoll;
+}

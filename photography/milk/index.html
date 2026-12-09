@@ -28,24 +28,261 @@
         <link href="resources/milk.css" rel="stylesheet">
         <link rel="icon" href="/favicon.png">
     </head>
-    <body class="bg-gray-950 w-screen [&>.body-text]:text-gray-400">
+    <body class="bg-gray-950 [&>.body-text]:text-gray-400">
 
         <div id="header" class="top-0 z-60"></div>
-        <div id="down" class="fixed bottom-5 w-screen flex justify-center items-center">
+
+        <div class="fixed bottom-5 w-screen flex justify-center items-center">
             <i class="fa-solid fa-angle-down text-white text-5xl animate-bounce"></i>
         </div>
         
         <a class="anchor" id="top"></a>
-        <p class="text-white text-6xl text-center py-8">Milk Tags</p>
+        <p class="text-white text-8xl text-center py-8 title">Durham Through Milk Tags</p>
         
         <!-- Plotly Map -->
-        <div class="h-screen pt-5">
-            <iframe style="border-style: none;" src="resources/milk-locs.html" class="w-full h-6/10 rounded-xl"></iframe>
+        <div class="h-130 pt-5">
+            <iframe style="border-style: none;" src="resources/milk-locs.html" class="h-9/10 w-full rounded-xl"></iframe>
         </div>
 
-        <div class="h-screen flex flex-row fade">
-            <div class="bg-[url(resources/milk-1.jpg)] bg-contain bg-center rotate-60 bg-no-repeat basis-2/3 -z-10"></div>
-            <p class="text-white basis-1/3">Hi :)</p>
+        <div class="sticky bottom-5 w-full flex justify-center items-center z-200">
+            <a href="#milk-1">
+                <i class="fa-solid fa-angle-down text-5xl opacity-0"></i>
+            </a>
+        </div>
+
+        <!-- 1st image -->
+        <div id="milk-1" class="h-screen flex flex-row fade">
+            <div class="bg-[url(resources/images/milk-1.jpg)] bg-contain bg-center rotate-70 bg-no-repeat basis-2/3 -z-10"></div>
+            <div class="bg-[url(resources/text/milk-1.png)] bg-contain bg-no-repeat basis-1/3 -z-20"></div>
+        </div>
+
+        <div class="sticky bottom-5 w-full flex justify-center items-center z-190">
+            <a href="#milk-2">
+                <i class="fa-solid fa-angle-down text-5xl opacity-0"></i>
+            </a>
+        </div>
+
+        <!-- 2nd image -->
+        <div id="milk-2" class="h-screen flex flex-row fade">
+            <div class="bg-[url(resources/text/milk-2.png)] bg-contain bg-center bg-no-repeat basis-1/3 translate-y-50 rotate-350 -z-20"></div>
+            <!-- <p class="basis-1/3 text-white text-lg text-center body pt-100 rotate-350">Corageously<br><br>Humerously<br><br>Creatively<br><br>Honestly<br><br>Interestingly<br><br>Independently</p> -->
+            <div class="bg-[url(resources/images/milk-2.jpg)] bg-contain bg-center rotate-340 bg-no-repeat basis-2/3 -z-10"></div>
+        </div>
+
+        <div class="sticky bottom-5 w-full flex justify-center items-center z-180">
+            <a href="#milk-3">
+                <i class="fa-solid fa-angle-down text-5xl opacity-0"></i>
+            </a>
+        </div>
+
+        <!-- 3rd image -->
+        <div id="milk-3" class="h-screen flex flex-row fade">
+            <div class="bg-[url(resources/images/milk-3.jpg)] bg-contain bg-center rotate-18 bg-no-repeat basis-2/3 -z-10"></div>
+            <div class="bg-[url(resources/text/milk-3.png)] bg-contain bg-center bg-no-repeat basis-1/3 -z-20 translate-y-20 -translate-x-10"></div>
+        </div>
+
+        <div class="sticky bottom-5 w-full flex justify-center items-center z-170">
+            <a href="#milk-4">
+                <i class="fa-solid fa-angle-down text-5xl opacity-0"></i>
+            </a>
+        </div>
+
+        <!-- 4th image -->
+        <div id="milk-4" class="h-screen flex flex-row fade">
+            <div class="bg-[url(resources/text/milk-4.png)] bg-contain bg-bottom bg-no-repeat basis-1/3 -z-20 -translate-y-30"></div>
+            <div class="bg-[url(resources/images/milk-4.jpg)] bg-contain bg-center bg-no-repeat basis-2/3 -z-10 rotate-35 -translate-x-10"></div>
+        </div>
+
+        <div class="sticky bottom-5 w-full flex justify-center items-center z-160">
+            <a href="#milk-5">
+                <i class="fa-solid fa-angle-down text-5xl opacity-0"></i>
+            </a>
+        </div>
+
+        <!-- 5th image -->
+        <div id="milk-5" class="h-screen flex flex-row fade">
+            <div class="bg-[url(resources/images/milk-5.jpg)] bg-contain bg-center bg-no-repeat basis-2/3 -z-10 rotate-10"></div>
+            <div class="bg-[url(resources/text/milk-5.png)] bg-contain bg-center bg-no-repeat basis-1/3 -z-20 translate-x-10"></div>
+        </div>
+
+        <div class="sticky bottom-5 w-full flex justify-center items-center z-150">
+            <a href="#milk-6">
+                <i class="fa-solid fa-angle-down text-5xl opacity-0"></i>
+            </a>
+        </div>
+
+        <!-- 6th image -->
+        <div id="milk-6" class="h-screen flex flex-row fade">
+            <div class="bg-[url(resources/text/milk-6.png)] bg-contain bg-center bg-no-repeat basis-1/3 -z-20 translate-y-35"></div>
+            <div class="bg-[url(resources/images/milk-6.jpg)] bg-contain bg-center bg-no-repeat basis-2/3 -z-10 translate-x-25"></div>
+        </div>
+
+        <div class="sticky bottom-5 w-full flex justify-center items-center z-140">
+            <a href="#milk-7">
+                <i class="fa-solid fa-angle-down text-5xl opacity-0"></i>
+            </a>
+        </div>
+
+        <!-- 7th image -->
+        <div id="milk-7" class="h-screen flex flex-row fade">
+            <div class="bg-[url(resources/images/milk-7.jpg)] bg-contain bg-center bg-no-repeat basis-2/3 -z-10 rotate-350"></div>
+            <div class="bg-[url(resources/text/milk-7.png)] bg-contain bg-right bg-no-repeat basis-1/3 -z-20 -translate-y-40 translate-x-15"></div>
+        </div>
+
+        <div class="sticky bottom-5 w-full flex justify-center items-center z-130">
+            <a href="#milk-8">
+                <i class="fa-solid fa-angle-down text-5xl opacity-0"></i>
+            </a>
+        </div>
+
+        <!-- 8th image -->
+        <div id="milk-8" class="h-screen flex flex-row fade">
+            <div class="bg-[url(resources/text/milk-8.png)] bg-contain bg-center bg-no-repeat basis-1/3 -z-20 translate-y-30 rotate-345"></div>
+            <div class="bg-[url(resources/images/milk-8.jpg)] bg-contain bg-center bg-no-repeat basis-2/3 -z-10 rotate-345"></div>
+        </div>
+
+        <div class="sticky bottom-5 w-full flex justify-center items-center z-120">
+            <a href="#milk-9">
+                <i class="fa-solid fa-angle-down text-5xl opacity-0"></i>
+            </a>
+        </div>
+
+        <!-- 9th image -->
+        <div id="milk-9" class="h-screen flex flex-row fade">
+            <div class="bg-[url(resources/images/milk-9.jpg)] bg-contain bg-center bg-no-repeat basis-2/3 -z-10 rotate-20"></div>
+            <div class="bg-[url(resources/text/milk-9.png)] bg-contain bg-top bg-no-repeat basis-1/3 -z-20"></div>
+        </div>
+
+        <div class="sticky bottom-5 w-full flex justify-center items-center z-110">
+            <a href="#milk-10">
+                <i class="fa-solid fa-angle-down text-5xl opacity-0"></i>
+            </a>
+        </div>
+
+        <!-- 10th image -->
+        <div id="milk-10" class="h-screen flex flex-row fade">
+            <div class="bg-[url(resources/text/milk-10.png)] bg-contain bg-center bg-no-repeat basis-1/3 -z-20"></div>
+            <div class="bg-[url(resources/images/milk-10.jpg)] bg-contain bg-center bg-no-repeat basis-2/3 -z-10"></div>
+        </div>
+
+        <div class="sticky bottom-5 w-full flex justify-center items-center z-100">
+            <a href="#milk-11">
+                <i class="fa-solid fa-angle-down text-5xl opacity-0"></i>
+            </a>
+        </div>
+
+        <!-- 11th image -->
+        <div id="milk-11" class="h-screen flex flex-row fade">
+            <div class="bg-[url(resources/images/milk-11.jpg)] bg-contain bg-center bg-no-repeat basis-2/3 -z-10 rotate-340"></div>
+            <div class="bg-[url(resources/text/milk-11.png)] bg-contain bg-top bg-no-repeat basis-1/3 -z-20 translate-y-25"></div>
+        </div>
+
+        <div class="sticky bottom-5 w-full flex justify-center items-center z-90">
+            <a href="#milk-12">
+                <i class="fa-solid fa-angle-down text-5xl opacity-0"></i>
+            </a>
+        </div>
+
+        <!-- 12th image -->
+        <div id="milk-12" class="h-screen flex flex-row fade">
+            <p class="basis-1/3 text-white text-lg text-center body pt-100 rotate-350"></p>
+            <div class="bg-[url(resources/images/milk-12.jpg)] bg-contain bg-center bg-no-repeat basis-2/3 -z-10 translate-y-15"></div>
+        </div>
+
+        <div class="sticky bottom-5 w-full flex justify-center items-center z-80">
+            <a href="#milk-13">
+                <i class="fa-solid fa-angle-down text-5xl opacity-0"></i>
+            </a>
+        </div>
+
+        <!-- 13th image -->
+        <div id="milk-13" class="h-screen flex flex-row fade">
+            <div class="bg-[url(resources/images/milk-13.jpg)] bg-contain bg-center bg-no-repeat basis-2/3 -z-10 rotate-10"></div>
+            <p class="basis-1/3 text-white text-lg text-center body pt-100 rotate-350"></p>
+        </div>
+
+        <div class="sticky bottom-5 w-full flex justify-center items-center z-70">
+            <a href="#milk-14">
+                <i class="fa-solid fa-angle-down text-5xl opacity-0"></i>
+            </a>
+        </div>
+
+        <!-- 14th image -->
+        <div id="milk-14" class="h-screen flex flex-row fade">
+            <div class="bg-[url(resources/images/milk-14.jpg)] bg-contain bg-center bg-no-repeat basis-2/3 -z-10 -translate-x-25"></div>
+            <p class="basis-1/3 text-white text-lg text-center body pt-100 rotate-350"></p>
+        </div>
+
+        <div class="sticky bottom-5 w-full flex justify-center items-center z-60">
+            <a href="#milk-15">
+                <i class="fa-solid fa-angle-down text-5xl opacity-0"></i>
+            </a>
+        </div>
+
+        <!-- 15th image -->
+        <div id="milk-15" class="h-screen flex flex-row fade">
+            <p class="basis-1/3 text-white text-lg text-center body pt-100 rotate-350"></p>
+            <div class="bg-[url(resources/images/milk-15.jpg)] bg-contain bg-center bg-no-repeat basis-2/3 -z-10 translate-x-20"></div>
+        </div>
+
+        <div class="sticky bottom-5 w-full flex justify-center items-center z-50">
+            <a href="#milk-16">
+                <i class="fa-solid fa-angle-down text-5xl opacity-0"></i>
+            </a>
+        </div>
+
+        <!-- 16th image -->
+        <div id="milk-16" class="h-screen flex flex-row fade">
+            <p class="basis-1/3 text-white text-lg text-center body pt-100 rotate-350"></p>
+            <div class="bg-[url(resources/images/milk-16.jpg)] bg-contain bg-center bg-no-repeat basis-2/3 -z-10 rotate-10"></div>
+        </div>
+
+        <div class="sticky bottom-5 w-full flex justify-center items-center z-40">
+            <a href="#milk-17">
+                <i class="fa-solid fa-angle-down text-5xl opacity-0"></i>
+            </a>
+        </div>
+
+        <!-- 17th image -->
+        <div id="milk-17" class="h-screen flex flex-row fade">
+            <div class="bg-[url(resources/images/milk-17.jpg)] bg-contain bg-center bg-no-repeat basis-2/3 -z-10 rotate-355"></div>
+            <p class="basis-1/3 text-white text-lg text-center body pt-100 rotate-350"></p>
+        </div>
+
+        <div class="sticky bottom-5 w-full flex justify-center items-center z-30">
+            <a href="#milk-18">
+                <i class="fa-solid fa-angle-down text-5xl opacity-0"></i>
+            </a>
+        </div>
+
+        <!-- 18th image -->
+        <div id="milk-18" class="h-screen flex flex-row fade">
+            <p class="basis-1/3 text-white text-lg text-center body pt-100 rotate-350"></p>
+            <div class="bg-[url(resources/images/milk-18.jpg)] bg-contain bg-right bg-no-repeat basis-2/3 -z-10 translate-x-25 translate-y-10"></div>
+        </div>
+
+        <div class="sticky bottom-5 w-full flex justify-center items-center z-20">
+            <a href="#milk-19">
+                <i class="fa-solid fa-angle-down text-5xl opacity-0"></i>
+            </a>
+        </div>
+
+        <!-- 19th image -->
+        <div id="milk-19" class="h-screen flex flex-row fade">
+            <div class="bg-[url(resources/images/milk-19.jpg)] bg-contain bg-center bg-no-repeat basis-2/3 -z-10 rotate-340"></div>
+            <p class="basis-1/3 text-white text-lg text-center body pt-100 rotate-350"></p>
+        </div>
+
+        <div class="sticky bottom-5 w-full flex justify-center items-center z-10">
+            <a href="#milk-20">
+                <i class="fa-solid fa-angle-down text-5xl opacity-0"></i>
+            </a>
+        </div>
+
+        <!-- 20th image -->
+        <div id="milk-20" class="h-screen flex flex-row fade">
+            <div class="bg-[url(resources/images/milk-20.jpg)] bg-contain bg-left bg-no-repeat basis-2/3 -z-10 -translate-x-25"></div>
+            <p class="basis-1/3 text-white text-lg text-center body pt-100 rotate-350"></p>
         </div>
 
         <div id="footer"></div>
